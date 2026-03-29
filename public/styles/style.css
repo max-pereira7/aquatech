@@ -1,1 +1,170 @@
 /* Adicionar aqui toda a estilização criada para sua aplicação. */
+/*Estilização Global da Página HTML e Body*/
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+/* Estilização do Header*/
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    background-color: black;
+    border-bottom: 3px solid #43acb5;
+    margin-bottom: 0;
+    box-sizing: border-box;
+    height: 100px;
+}
+
+.titulo {
+    color: #43acb5;
+    font-weight: bold;
+    margin-right: 30px;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+}
+
+.navbar li {
+    padding: 20px;
+    list-style: none;
+    color: #957055;
+    font-weight: bold;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #b18362;
+    transition: 0.3s;
+
+}
+
+.navbar a.active {
+  color: #ffd700;
+  font-weight: bold;
+}
+
+/*Estilização da Tela de Cards de Login e Cadastro*/
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    background-image: url(../assets/imgs/bg-jelly-fish-para_outras_pags.png);
+    padding: 50px;
+    height: 80vh;
+}
+
+.card {
+    color: #d2798f;
+    padding: 20px 60px 25px 60px;
+    background-color: #e5e5e5;
+    border-radius: 10px;
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.campo input {
+    display: block;
+    height: 30px;
+    width: 500px;
+    border: 3px solid #43acb5;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    text-align: center;
+}
+
+.campo span {
+    font-weight: bold;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario button {
+    width: 130px;
+    align-self: center;
+    padding: 7px;
+    text-align: center;
+    margin-top: 10px;
+    background-color: #f30f5b;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+/*Estilização da Página Principal*/
+.banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 65%;
+    background-image: url(../assets/imgs/bg-jelly-fish-para-home.png);
+}
+
+.banner p {
+    width: 10%;
+    font-size: x-large;
+    color: #d7d7d7;
+    margin-right: 50px;
+}
+
+.banner span {
+    color: white;
+    font-weight: bold;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #d7d7d7;
+}
+
+.boxes {
+    display: flex;
+    gap: 150px;
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.box img {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+.box h4 {
+    color: #e91e63;
+    margin-bottom: 10px;
+}
+
+.box p {
+    font-size: 14px;
+    color: #555;
+    width: 300px;
+}
+
+/*Estilização do Footer*/
+.footer {
+    display: flex;
+    justify-content: center;
+    background-color: #43acb5;
+    padding: 13px;
+}
